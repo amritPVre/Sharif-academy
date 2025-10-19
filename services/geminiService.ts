@@ -3,7 +3,7 @@
 export const generateStudyQuestions = async (topic: string): Promise<string> => {
   // IMPORTANT: Replace <YOUR_OPENROUTER_API_KEY> with your actual OpenRouter API key.
   const apiKey = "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"; 
-  const siteUrl = "https://sharif-saabs-academy.ai-studio.app"; // Optional: Replace with your actual site URL for rankings
+  const siteUrl = "https://sharif-academy.vercel.app"; // Optional: Replace with your actual site URL for rankings
   const siteName = "Sharif Saab's Academy"; // Optional: Replace with your actual site name for rankings
 
   if (apiKey === "<YOUR_OPENROUTER_API_KEY>") {
